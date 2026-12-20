@@ -2,7 +2,7 @@
 """The Funniest One-Line Excuse for Forgetting a Birthday."""
 import os
 
-ENTRY_TEXT = "I bought your cake a month early, ate it to check for poison, and have been too ashamed to buy another one since.\n"
+ENTRY_TEXT = "I bought your cake a month early, ate the whole thing checking for poison, survived, and have been too ashamed to replace it since.\n"
 
 assert 1 <= len(ENTRY_TEXT) <= 200, len(ENTRY_TEXT)
 assert ENTRY_TEXT.count("\n") == 1 and ENTRY_TEXT.endswith("\n")
