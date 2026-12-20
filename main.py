@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""The Funniest One-Line Excuse for Forgetting a Birthday."""
+import os
+
+ENTRY_TEXT = "I bought your cake a month early, ate it to check for poison, and have been too ashamed to buy another one since.\n"
+
+assert 1 <= len(ENTRY_TEXT) <= 200, len(ENTRY_TEXT)
+assert ENTRY_TEXT.count("\n") == 1 and ENTRY_TEXT.endswith("\n")
+
+def main():
+    out = "/output/entry.txt"
+    try:
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "w", encoding="utf-8") as f:
+            f.write(ENTRY_TEXT)
+    except OSError:
+        with open("entry.txt", "w", encoding="utf-8") as f:
+            f.write(ENTRY_TEXT)
+    print(ENTRY_TEXT, end="")
+    print(f"[{len(ENTRY_TEXT)} chars incl newline]")
+
+if __name__ == "__main__":
+    main()
